@@ -1,5 +1,41 @@
 [
   {
+    "title": "Bruins reel off 5 straight goals to sink Red Wings",
+    "normalizedTitle": "bruins reel off 5 straight goals to sink red wings",
+    "keywords": [
+      "apiece",
+      "boston",
+      "bruins",
+      "consecutive",
+      "contributed",
+      "detroit",
+      "five",
+      "fraser",
+      "geekie",
+      "goals",
+      "minten",
+      "morgan",
+      "peterka",
+      "points",
+      "red",
+      "reel",
+      "route",
+      "saturday",
+      "scored",
+      "sink",
+      "straight",
+      "three",
+      "visiting",
+      "win",
+      "wings"
+    ],
+    "category": "Sports",
+    "categoryKey": "sports",
+    "slug": "boston-bruins-extend-goal-streak-with-five-straight-wins-beating-red-wings-6-3",
+    "sourceUrl": "https://lufkindailynews.com/news_reuters/sports/bruins-reel-off-5-straight-goals-to-sink-red-wings/article_5325a7d6-8168-58b8-83a6-53e581c80e0e.html",
+    "timestamp": "2026-12-06T19:10:27.979Z"
+  },
+  {
     "title": "NCUI conducts interactive session on Co-operatives",
     "normalizedTitle": "ncui conducts interactive session on cooperatives",
     "keywords": [
@@ -6299,36 +6335,5 @@
     "slug": "ai-chips-defined-as-gpus-evolving-from-sidekick-to-main-processor-roles",
     "sourceUrl": "https://www.thehindubusinessline.com/info-tech/what-are-ai-chips-and-whats-so-special-about-nvidias/article71757061.ece",
     "timestamp": "2026-11-29T19:13:44.332Z"
-  },
-  {
-    "title": "Drug addiction major challenge to dreams of youth: PM Modi",
-    "normalizedTitle": "drug addiction major challenge to dreams of youth pm modi",
-    "keywords": [
-      "abhiyan",
-      "addiction",
-      "among",
-      "baat",
-      "challenge",
-      "combating",
-      "dreams",
-      "drug",
-      "highlights",
-      "major",
-      "mann",
-      "modi",
-      "mukt",
-      "nasha",
-      "societal",
-      "stories",
-      "success",
-      "support",
-      "youth",
-      "yuva"
-    ],
-    "category": "India",
-    "categoryKey": "india",
-    "slug": "pm-modi-flags-drug-addiction-challenge-cites-nasha-mukt-yuva-abhiyan-in-mann-ki-baat",
-    "sourceUrl": "https://www.thehindu.com/news/national/140th-episode-of-mann-ki-baat-pm-modi-on-november-29-2026/article71757079.ece",
-    "timestamp": "2026-11-29T18:34:22.917Z"
   }
 ]
