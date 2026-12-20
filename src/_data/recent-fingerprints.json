@@ -1,5 +1,29 @@
 [
   {
+    "title": "Being smart with AI",
+    "normalizedTitle": "being smart with ai",
+    "keywords": [
+      "balancing",
+      "core",
+      "creativity",
+      "critical",
+      "education",
+      "human",
+      "preserving",
+      "reflection",
+      "smart",
+      "thinking",
+      "thoughtful",
+      "tool",
+      "values"
+    ],
+    "category": "Tech",
+    "categoryKey": "tech",
+    "slug": "being-smart-with-ai-balancing-ai-tools-with-human-creativity-and-education-values",
+    "sourceUrl": "https://www.thehindu.com/opinion/open-page/being-smart-with-ai/article71810898.ece",
+    "timestamp": "2026-12-20T07:12:52.442Z"
+  },
+  {
     "title": "1.5 lakh women expected at Matrushakti Abhivandana on Vaikunta Ekadashi: Kumaraswamy highlights JD(S)’s focus on women empowerment",
     "normalizedTitle": "15 lakh women expected at matrushakti abhivandana on vaikunta ekadashi kumaraswamy highlights jdss focus on women empowerment",
     "keywords": [
@@ -4794,48 +4818,5 @@
     "slug": "police-explore-ai-tools-for-gun-crime-investigations-amid-surveillance-concerns",
     "sourceUrl": "https://www.bostonglobe.com/2026/12/12/nation/police-want-more-tools-help-solve-gun-crime-some-are-turning-ai/",
     "timestamp": "2026-12-13T09:11:41.084Z"
-  },
-  {
-    "title": "The zero-sum AI race narrative is unfounded and harmful to global adoption",
-    "normalizedTitle": "the zerosum ai race narrative is unfounded and harmful to global adoption",
-    "keywords": [
-      "adoption",
-      "argue",
-      "billion",
-      "board",
-      "ceo",
-      "days",
-      "following",
-      "framing",
-      "global",
-      "globally",
-      "harmful",
-      "house",
-      "huang",
-      "input",
-      "jensen",
-      "models",
-      "narrative",
-      "nvidia",
-      "open",
-      "ouster",
-      "race",
-      "reinstated",
-      "researchers",
-      "save",
-      "sum",
-      "take",
-      "unfounded",
-      "weight",
-      "white",
-      "winner",
-      "year",
-      "zero"
-    ],
-    "category": "Tech",
-    "categoryKey": "tech",
-    "slug": "nvidia-restores-jensen-huang-after-white-house-input-researchers-reject-ai-race-myth",
-    "sourceUrl": "https://completeaitraining.com/news/the-zero-sum-ai-race-narrative-is-unfounded-and-harmful-to/",
-    "timestamp": "2026-12-13T05:12:16.229Z"
   }
 ]
